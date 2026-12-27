@@ -1,0 +1,13 @@
+tienda_id,nombre,ciudad,formato,superficie_m2,alquiler_mensual,fecha_apertura
+T01,Granada Centro,Granada,Calle,95,2900,2018-04-12
+T02,Granada Campus,Granada,Universidad,70,1900,2019-09-02
+T03,Málaga Soho,Málaga,Calle,110,3900,2017-06-20
+T04,Málaga Teatinos,Málaga,Universidad,80,2300,2020-02-10
+T05,Sevilla Triana,Sevilla,Calle,100,3400,2018-10-05
+T06,Sevilla Nervión,Sevilla,Centro comercial,85,3800,2021-03-18
+T07,Córdoba Judería,Córdoba,Calle,75,2400,2019-05-14
+T08,Jaén Estación,Jaén,Estación,60,2100,2020-11-09
+T09,Almería Rambla,Almería,Calle,70,2000,2021-06-01
+T10,Cádiz Puerto,Cádiz,Estación,65,2200,2022-04-22
+T11,Huelva Merced,Huelva,Calle,70,1800,2025-03-15
+T12,Málaga Muelle,Málaga,Centro comercial,90,4300,2025-10-01

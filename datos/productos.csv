@@ -1,0 +1,33 @@
+producto_id,descripcion
+CAF-ESP-001,Espresso | 60 ml
+CAF-ESP-002,Cortado | 90 ml
+CAF-LEC-003,Café con leche | 250 ml
+CAF-LEC-004,Cappuccino | 300 ml
+CAF-LEC-005,Flat white | 240 ml
+CAF-LEC-006,Latte avena | 350 ml
+CAF-FIL-007,V60 origen Etiopía | 300 ml
+CAF-FIL-008,Cold brew | 350 ml
+TEI-TEV-009,Té verde sencha | 350 ml
+TEI-TEV-010,Matcha latte | 300 ml
+TEI-INF-011,Manzanilla con miel | 350 ml
+TEI-INF-012,Chai latte | 350 ml
+BOL-HOJ-013,Croissant mantequilla | 80 g
+BOL-HOJ-014,Napolitana chocolate | 95 g
+BOL-HOJ-015,Palmera azúcar | 110 g
+BOL-TAR-016,Tarta de zanahoria | 140 g
+BOL-TAR-017,Cheesecake | 150 g
+BOL-TAR-018,Brownie | 90 g
+BOL-GAL-019,Cookie avena | 70 g
+SAL-TOS-020,Tostada tomate y aceite | 160 g
+SAL-TOS-021,Tostada aguacate | 220 g
+SAL-TOS-022,Tostada jamón ibérico | 200 g
+SAL-BOC-023,Bagel salmón | 230 g
+SAL-BOC-024,Sándwich mixto | 180 g
+SAL-BRU-025,Bowl açaí | 350 g
+SAL-BRU-026,Huevos benedictine | 280 g
+BEB-ZUM-027,Zumo de naranja | 250 ml
+BEB-ZUM-028,Smoothie frutos rojos | 350 ml
+BEB-REF-029,Agua mineral | 500 ml
+BEB-REF-030,Kombucha jengibre | 330 ml
+MER-GRA-031,Café en grano Huila | 250 g
+MER-ACC-032,Taza Nébeda | 300 ml

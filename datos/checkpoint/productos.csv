@@ -1,0 +1,33 @@
+producto_id,nombre,tamano,unidad,familia,subfamilia
+CAF-ESP-001,Espresso,60.0,ml,CAF,ESP
+CAF-ESP-002,Cortado,90.0,ml,CAF,ESP
+CAF-LEC-003,Café con leche,250.0,ml,CAF,LEC
+CAF-LEC-004,Cappuccino,300.0,ml,CAF,LEC
+CAF-LEC-005,Flat white,240.0,ml,CAF,LEC
+CAF-LEC-006,Latte avena,350.0,ml,CAF,LEC
+CAF-FIL-007,V60 origen Etiopía,300.0,ml,CAF,FIL
+CAF-FIL-008,Cold brew,350.0,ml,CAF,FIL
+TEI-TEV-009,Té verde sencha,350.0,ml,TEI,TEV
+TEI-TEV-010,Matcha latte,300.0,ml,TEI,TEV
+TEI-INF-011,Manzanilla con miel,350.0,ml,TEI,INF
+TEI-INF-012,Chai latte,350.0,ml,TEI,INF
+BOL-HOJ-013,Croissant mantequilla,80.0,g,BOL,HOJ
+BOL-HOJ-014,Napolitana chocolate,95.0,g,BOL,HOJ
+BOL-HOJ-015,Palmera azúcar,110.0,g,BOL,HOJ
+BOL-TAR-016,Tarta de zanahoria,140.0,g,BOL,TAR
+BOL-TAR-017,Cheesecake,150.0,g,BOL,TAR
+BOL-TAR-018,Brownie,90.0,g,BOL,TAR
+BOL-GAL-019,Cookie avena,70.0,g,BOL,GAL
+SAL-TOS-020,Tostada tomate y aceite,160.0,g,SAL,TOS
+SAL-TOS-021,Tostada aguacate,220.0,g,SAL,TOS
+SAL-TOS-022,Tostada jamón ibérico,200.0,g,SAL,TOS
+SAL-BOC-023,Bagel salmón,230.0,g,SAL,BOC
+SAL-BOC-024,Sándwich mixto,180.0,g,SAL,BOC
+SAL-BRU-025,Bowl açaí,350.0,g,SAL,BRU
+SAL-BRU-026,Huevos benedictine,280.0,g,SAL,BRU
+BEB-ZUM-027,Zumo de naranja,250.0,ml,BEB,ZUM
+BEB-ZUM-028,Smoothie frutos rojos,350.0,ml,BEB,ZUM
+BEB-REF-029,Agua mineral,500.0,ml,BEB,REF
+BEB-REF-030,Kombucha jengibre,330.0,ml,BEB,REF
+MER-GRA-031,Café en grano Huila,250.0,g,MER,GRA
+MER-ACC-032,Taza Nébeda,300.0,ml,MER,ACC
